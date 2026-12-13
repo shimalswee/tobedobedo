@@ -1,0 +1,19 @@
+{
+  "name": "tobedobedo",
+  "short_name": "tobedobedo",
+  "description": "Dump what is on your mind and get today done.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F2F4F8",
+  "theme_color": "#F2F4F8",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
